@@ -2,6 +2,12 @@
 
 346 publications from 2003 to 2027, newest first. Select a title to open its PDF. [Download the BibTeX bibliography](publications.bib).
 
+**[Explore the interactive publication map](https://jcabot.github.io/my-research-papers/)**
+
+Search by title, author or year and open a paper’s PDF from the map. Arrows point from a cited paper to a paper that cites it. Select a paper once to see its direct connections, then select it again to follow every outgoing citation path. The map shows citations within this collection.
+
+To create your own map from BibTeX and PDFs, see the [Research Atlas source code and setup instructions](https://github.com/jcabot/research-visualization). The source repository is currently private and requires access.
+
 | Year | Title | Authors | Venue | Links |
 | ---: | --- | --- | --- | --- |
 | 2027 | [Tabular foundation models and few-shot LLMs for IoT intrusion detection](pdfs/2027%20-%20Tabular%20foundation%20models%20and%20few-shot%20LLMs%20for%20IoT%20intrusion%20detection.pdf) | Joachim de Curtò, Pablo García, Irene Zarza, Jordi Cabot, Juan-Carlos Cano, Carlos T. Calafate | Inf. Process. Manag. | [DOI](https://doi.org/10.1016/j.ipm.2026.105309) · [DBLP](https://dblp.org/rec/journals/ipm/CurtoGZCCC27) |
