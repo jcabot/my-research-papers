@@ -6,7 +6,7 @@
 
 Search by title, author or year and open a paper’s PDF from the map. Arrows point from a cited paper to a paper that cites it. Select a paper once to see its direct connections, then select it again to follow every outgoing citation path. The map shows citations within this collection.
 
-To create your own map from BibTeX and PDFs, see the [Research Atlas source code and setup instructions](https://github.com/jcabot/research-visualization). The source repository is currently private and requires access.
+To create your own map from BibTeX and PDFs, see the [Research Atlas source code and setup instructions](https://github.com/jcabot/research-visualization).
 
 | Year | Title | Authors | Venue | Links |
 | ---: | --- | --- | --- | --- |
